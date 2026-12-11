@@ -1,0 +1,12 @@
+Flappy-Sei/[Ll]ibrary/
+Flappy-Sei/[Tt]emp/
+Flappy-Sei/[Oo]bj/
+Flappy-Sei/[Bb]uild/
+Flappy-Sei/[Bb]uilds/
+Flappy-Sei/[Ll]ogs/
+Flappy-Sei/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
